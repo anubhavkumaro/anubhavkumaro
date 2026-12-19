@@ -20,7 +20,7 @@
 
 * 🔗 GitHub: https://github.com/anubhavkumaro
 * 💼 LinkedIn: *(Add your link)*
-* 📧 Email: *(Add your email)*
+* 📧 Email: anubhav.dev7070@outlook.com
 
 ---
 
